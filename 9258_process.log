@@ -1,0 +1,13 @@
+[2026-02-13T10:19:06+00:00] [START] 开始处理项目 misterboe-strapi-mcp-server
+[2026-02-13T10:19:06+00:00] [INFO] 项目类型：Node.js项目
+[2026-02-13T10:19:06+00:00] [INFO] 编程语言：TypeScript/Node.js
+[2026-02-13T10:19:06+00:00] [INFO] 传输协议：stdio
+[2026-02-13T10:19:06+00:00] [INFO] MCP SDK：@modelcontextprotocol/sdk
+[2026-02-13T10:19:06+00:00] [SUCCESS] 项目分析完成，这是一个MCP服务端项目
+[2026-02-13T10:19:41+00:00] [SUCCESS] 本地测试通过：成功获取5个工具
+[2026-02-13T10:19:41+00:00] [INFO] 工具列表：
+  - strapi_list_servers
+  - strapi_get_content_types
+  - strapi_get_components
+  - strapi_rest
+  - strapi_upload_media
